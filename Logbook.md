@@ -1,3 +1,6 @@
 Logbook
 
+The template of the thesis was implemented in an overleaf document before week 1, where the parts of the thesis design were placed in their fitting sections. 
+
 _Week 1_
+* 1/04: EDA based on the comments of the thesis design. Specifically, investigating the data types of individual variables, plotting distirubtions, and selecting the features that are suitable for the research. A start was made on extracting topics from subtitles. Also, the introduction was written. 
