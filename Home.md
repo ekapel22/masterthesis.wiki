@@ -10,7 +10,7 @@ Preliminary project plan:
   <tr>
     <td>1</td>
     <td>01/04 - 05/04</td>
-    <td>Introduction done. Data cleaned. Data richness investigated per broadcaster. Key topics extracted from subtitles. _Evaluate extracted topics._ </td>
+    <td>Introduction done. Data cleaned. Data richness investigated per broadcaster. Key topics extracted from subtitles. <i>Evaluate extracted topics.</i> </td>
   </tr>
   <tr>
     <td>2</td>
