@@ -5,4 +5,4 @@ The template of the thesis was implemented in an overleaf document before week 1
 _Week 1_
 * 1/04: EDA based on the comments of the thesis design. Specifically, investigating the data types of individual variables, plotting distributions, and selecting the features that are suitable for the research. A start was made on extracting topics from subtitles. Also, the introduction was written. 
 * 3/04: Worked on extracting subtitles out of POMS data, especially the cleaning of the subtitles (dutch POS-tagging, stemming, stop word & punctuation removal, tokenization). Started on performing LDA to model topics. 
-* 4/04: Performed LDA on test and POMS data. Investigate other types of topic modeling methods. EDA on the enriched dataset.
+* 4/04: Performed LDA on test and POMS data. Investigate other types of topic modeling methods (LDA was determined to be most fitting). EDA on the enriched dataset.
