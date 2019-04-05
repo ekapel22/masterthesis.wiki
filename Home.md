@@ -8,7 +8,7 @@ Project plan:
     <th>Achievements</th>
   </tr>
   <tr>
-    <td bgcolor="#ebffea">1</td>
+    <td><b>1</b></td>
     <td>01/04 - 05/04</td>
     <td>Introduction done. Pre-processed and described data. Data richness investigated per broadcaster. Key topics extracted from subtitles.  </td>
   </tr>
