@@ -1,6 +1,6 @@
 Thesis design document: https://www.overleaf.com/read/dxmmnfzzykyb
 
-Preliminary project plan: 
+Project plan: 
 
 <table>
   <tr>
@@ -10,12 +10,12 @@ Preliminary project plan:
   <tr>
     <td>1</td>
     <td>01/04 - 05/04</td>
-    <td>Introduction done. Data cleaned. Data richness investigated per broadcaster. Key topics extracted from subtitles. <i>Evaluate extracted topics.</i> </td>
+    <td>Introduction done. Data cleaned. Pre-processed and described data. Data richness investigated per broadcaster. Key topics extracted from subtitles.  </td>
   </tr>
   <tr>
     <td>2</td>
     <td>08/04 - 12/04</td>
-    <td>Literature done. Pre-processed and described data. Investigated and described current performance.</td>
+    <td>Literature done. Investigated and described current performance. Evaluate extracted topics.</td>
   </tr>
   <tr>
     <td>3</td>
