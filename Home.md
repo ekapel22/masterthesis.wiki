@@ -15,7 +15,7 @@ Project plan:
   <tr>
     <td>2</td>
     <td>08/04 - 12/04</td>
-    <td>Literature done. Investigated and described current performance. Evaluate extracted topics.</td>
+    <td>Literature done. Investigated and described current performance. Evaluate extracted topics. Data section done. </td>
   </tr>
   <tr>
     <td>3</td>
