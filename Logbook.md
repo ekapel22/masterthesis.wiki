@@ -9,4 +9,4 @@ _Week 1_
 * 5/04: Worked on improving the topic modeling with bigrams and trigrams. Added eda on subtitles. Investigated richness of descriptions per broadcaster in POMS.
 
 _Week 2_
-* 8/04: Investigated Dutch lemmatizers for subtitle processing (no good candidates were found that worked). Investigated literature on hybrid recommender systems based on RecSys conferences. Looked a bit into the genres of items.
+* 8/04: Investigated Dutch lemmatizers for subtitle processing (no good candidates were found that worked). Investigated literature on hybrid recommender systems based on RecSys conferences. Looked a bit into the genres of items. More investigation into NaN values of both poms and poms-enriched data.
