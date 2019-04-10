@@ -13,7 +13,7 @@ Project plan:
     <td>Introduction done. Pre-processed and described data. Data richness investigated per broadcaster. Key topics extracted from subtitles.  </td>
   </tr>
   <tr>
-    <td>2</td>
+    <td><b>2</b></td>
     <td>08/04 - 12/04</td>
     <td>Literature done. Investigated and described current performance. Evaluate extracted topics. Data section done. </td>
   </tr>
