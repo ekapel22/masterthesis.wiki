@@ -10,4 +10,4 @@ _Week 1_
 
 _Week 2_
 * 8/04: Investigated Dutch lemmatizers for subtitle processing (no good candidates were found that worked). Investigated literature on hybrid recommender systems based on RecSys conferences. Looked a bit into the genres of items. More investigation into NaN values of both poms and poms-enriched data.
-* 10/04: New EDA on the enriched poms dataset.
+* 10/04: New EDA on the enriched poms dataset. Getting the right stream data.
