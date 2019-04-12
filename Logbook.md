@@ -12,3 +12,4 @@ _Week 2_
 * 8/04: Investigated Dutch lemmatizers for subtitle processing (no good candidates were found that worked). Investigated literature on hybrid recommender systems based on RecSys conferences. Looked a bit into the genres of items. More investigation into NaN values of both poms and poms-enriched data.
 * 10/04: New EDA on the enriched poms dataset. Getting the right stream data. 
 * 11/04: Reading literature on hybrid recommender systems. Improving the data preparation on new stream data, and selecting features for further investigation. Familiarize a bit with the current recommendation algorithm. EDA almost finished on the right POMS streams data (only subtitles).
+* 12.04: Working on improved subtitle extraction using the API (partitioning). Looked into pyspark topic modeling.
