@@ -15,4 +15,4 @@ _Week 2_
 * 12/04: Working on improved subtitle extraction using the API (partitioning). Looked into pyspark topic modeling.
 
 _Week 3_
-* 15/04: Selected possible features for content, investigating how to represent them best for each item.
+* 15/04: Selected possible features for content, investigating how to represent them best for each item. Some more preprocessing based on stream specifications.
