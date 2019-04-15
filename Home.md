@@ -18,7 +18,7 @@ Project plan:
     <td>Literature done. Investigated and described current performance. Evaluate extracted topics. Data section done. </td>
   </tr>
   <tr>
-    <td>3</td>
+    <td><b>3</b></td>
     <td>15/04 - 19/04</td>
     <td>Method section done. Features investigated and selected. First content-based filtering method was set up.</td>
   </tr>
