@@ -15,12 +15,12 @@ Project plan:
   <tr>
     <td><b>2</b></td>
     <td>08/04 - 12/04</td>
-    <td>Literature done. Investigated and described current performance. Evaluate extracted topics. Data section done. </td>
+    <td>Investigated and described current performance. Evaluated extracted topics. Finish EDA and data section done. </td>
   </tr>
   <tr>
     <td><b>3</b></td>
     <td>15/04 - 19/04</td>
-    <td>Method section done. Features investigated and selected. First content-based filtering method was set up.</td>
+    <td>Literature section done. Features investigated and selected. First content-based filtering method was set up.</td>
   </tr>
   <tr>
     <td>4</td>
@@ -30,7 +30,7 @@ Project plan:
   <tr>
     <td>5</td>
     <td>29/04 - 03/05</td>
-    <td>Compared performance of content-based filtering methods. Investigated integrating content-based filtering and collaborative filtering.</td>
+    <td>Compared performance of content-based filtering methods. Investigated integrating content-based filtering and collaborative filtering. Method section done. </td>
   </tr>
   <tr>
     <td>6</td>
