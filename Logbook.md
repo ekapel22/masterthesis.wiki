@@ -18,3 +18,4 @@ _Week 3_
 * 15/04: Selected possible features for content, investigating how to represent them best for each item. Some more preprocessing based on new data with new stream specifications. EDA on new data and topic modeling on new data. Look a bit into related work.
 * 16/04: Work on literature. 
 * 18/04: More work on literature. Complete EDA on final form of data. 
+* 19/04: More literature.
