@@ -23,7 +23,7 @@ Project plan:
     <td>Literature section done. Features investigated and selected. First content-based filtering method was set up.</td>
   </tr>
   <tr>
-    <td>4</td>
+    <td><b>4</b></td>
     <td>22/04 - 26/04</td>
     <td>Worked out results for the first method. Second content-based filtering method was set up. Worked out results for the second method.</td>
   </tr>
