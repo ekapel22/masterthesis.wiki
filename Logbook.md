@@ -19,3 +19,6 @@ _Week 3_
 * 16/04: Work on literature. 
 * 18/04: More work on literature. Complete EDA on final form of data. 
 * 19/04: More literature.
+
+_Week 4_
+* 23/04: Finish literature.
