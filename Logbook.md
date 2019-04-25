@@ -23,3 +23,4 @@ _Week 3_
 _Week 4_
 * 23/04: Finish literature.
 * 24/04: Work on progress presentation for the thesis meeting. Tried out several recommender algorithms with Movielens dataset. Work on data section. 
+* 25/04: Look at event data. Work on data section.
