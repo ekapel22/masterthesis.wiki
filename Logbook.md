@@ -24,3 +24,4 @@ _Week 4_
 * 23/04: Finish literature.
 * 24/04: Work on progress presentation for the thesis meeting. Tried out several recommender algorithms with Movielens dataset. Work on data section. 
 * 25/04: Look at event data. Work on data section. Have thesis meeting. 
+* 26/04: Finish data section. Process event data. Worked on hot-encoding the features genres and credits. Will work on hot-encoding the subtitles using TF-IDF on series level on the top amount of words. 
