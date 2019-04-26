@@ -30,7 +30,7 @@ Project plan:
   <tr>
     <td>5</td>
     <td>29/04 - 03/05</td>
-    <td>Described the performance of the current recommender system. Investigated integrating content-based filtering and collaborative filtering. Method section done. </td>
+    <td>Described the performance of the current recommender system. Investigated integrating content-based filtering and collaborative filtering. Method and evaluation section done. </td>
   </tr>
   <tr>
     <td>6</td>
