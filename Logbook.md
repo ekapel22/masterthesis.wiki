@@ -25,3 +25,6 @@ _Week 4_
 * 24/04: Work on progress presentation for the thesis meeting. Tried out several recommender algorithms with Movielens dataset. Work on data section. 
 * 25/04: Look at event data. Work on data section. Have thesis meeting. 
 * 26/04: Finished the data section, it may be the case that some small details need to be added. Process event data. Worked on hot-encoding the features genres and credits. Will work on hot-encoding the subtitles using TF-IDF on series level on the top amount of words. Investigated the evaluation metrics and came to the conclusion to use CTR and precision.
+
+_Week 5_
+* 23/04: Finish evaluation section with chosen metrics: CTR and NDCG. Worked on hot-encoding the credits. Investigate the event data some more. 
