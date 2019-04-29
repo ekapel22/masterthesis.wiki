@@ -28,7 +28,7 @@ Project plan:
     <td>Experimented with recommendation algorithms (collaborative filtering & content-based). Data and literature section done.</td>
   </tr>
   <tr>
-    <td>5</td>
+    <td><b>5</b></td>
     <td>29/04 - 03/05</td>
     <td>Described the performance of the current recommender system. Investigated integrating content-based filtering and collaborative filtering. Method and evaluation section done. </td>
   </tr>
