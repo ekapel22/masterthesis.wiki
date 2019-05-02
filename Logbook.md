@@ -30,4 +30,4 @@ _Week 5_
 * 23/04: Finish evaluation section with chosen metrics: CTR and NDCG. Worked on hot-encoding the credits. Investigate the event data some more. Write a bit about the current recommendation system.
 * 24/04: Improve EDA with data on series level. Aggregated subtitles on series level and performed TF-IDF (using HashingTF and CountVectorizer). Finished pre-processing the event data and investigated making an offline train/test set. 
 * 25/04: Work on preparing notebooks for thesis meeting. Working on making offline train/test set. Finished investigating the performance of the current recommendation system (RQ1).
-* 26/04: Work on offline evaluation set (RQ2+3).
+* 26/04: Work on offline evaluation set (RQ2+3). Also, look at content features (RQ3).
