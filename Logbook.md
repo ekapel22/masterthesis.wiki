@@ -31,3 +31,6 @@ _Week 5_
 * 24/04: Improve EDA with data on series level. Aggregated subtitles on series level and performed TF-IDF (using HashingTF and CountVectorizer). Finished pre-processing the event data and investigated making an offline train/test set. 
 * 25/04: Work on preparing notebooks for thesis meeting. Working on making offline train/test set. Finished investigating the performance of the current recommendation system (RQ1).
 * 26/04: Work on offline evaluation set (RQ2+3). Also, look at content features (RQ3). Thesis meeting.
+
+_Week 6_
+(Credit one-hot encoding, subs tf-idf, writing sections, hybrid with broadcaster on March event data)
