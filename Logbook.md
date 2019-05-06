@@ -33,4 +33,5 @@ _Week 5_
 * 26/04: Work on offline evaluation set (RQ2+3). Also, look at content features (RQ3). Thesis meeting.
 
 _Week 6_
-(Credit one-hot encoding, subs tf-idf, writing sections, hybrid with broadcaster on March event data)
+* Working on train and test set, and performing lightfm hybrid method on it
+* (Credit one-hot encoding, subs tf-idf, writing sections, hybrid with broadcaster on March event data)
