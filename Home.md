@@ -33,7 +33,7 @@ Project plan:
     <td>Described the performance of the current recommender system. Investigated integrating content-based filtering and collaborative filtering. Method and evaluation section done. </td>
   </tr>
   <tr>
-    <td>6</td>
+    <td><b>6</b></td>
     <td>06/05 - 10/05</td>
     <td>Mid-presentation: preliminary results evaluated. Hybrid recommender system was set up.</td>
   </tr>
