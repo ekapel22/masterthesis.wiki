@@ -34,5 +34,5 @@ _Week 5_
 
 _Week 6_
 * 6/05: Working on train and test set of March data. Executing a hybrid recommender system using the LightFM model on the pre-processed event data, by using only the broadcaster as feature. 
-* 7/05: Improving the offline dataset. Ran the LightFM model over improved dataset.
+* 7/05: Improving the offline dataset. Ran the LightFM model over improved dataset. New literature. 
 * (Credit one-hot encoding, subs tf-idf, writing sections.
