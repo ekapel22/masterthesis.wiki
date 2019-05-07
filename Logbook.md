@@ -27,11 +27,12 @@ _Week 4_
 * 26/04: Finished the data section, it may be the case that some small details need to be added. Process event data. Worked on hot-encoding the features genres and credits. Will work on hot-encoding the subtitles using TF-IDF on series level on the top amount of words. Investigated the evaluation metrics and came to the conclusion to use CTR and precision.
 
 _Week 5_
-* 23/04: Finish evaluation section with chosen metrics: CTR and NDCG. Worked on hot-encoding the credits. Investigate the event data some more. Write a bit about the current recommendation system.
-* 24/04: Improve EDA with data on series level. Aggregated subtitles on series level and performed TF-IDF (using HashingTF and CountVectorizer). Finished pre-processing the event data and investigated making an offline train/test set. 
-* 25/04: Work on preparing notebooks for thesis meeting. Working on making offline train/test set. Finished investigating the performance of the current recommendation system (RQ1).
-* 26/04: Work on offline evaluation set (RQ2+3). Also, look at content features (RQ3). Thesis meeting.
+* 29/04: Finish evaluation section with chosen metrics: CTR and NDCG. Worked on hot-encoding the credits. Investigate the event data some more. Write a bit about the current recommendation system.
+* 30/04: Improve EDA with data on series level. Aggregated subtitles on series level and performed TF-IDF (using HashingTF and CountVectorizer). Finished pre-processing the event data and investigated making an offline train/test set. 
+* 01/05: Work on preparing notebooks for thesis meeting. Working on making offline train/test set. Finished investigating the performance of the current recommendation system (RQ1).
+* 02/05: Work on offline evaluation set (RQ2+3). Also, look at content features (RQ3). Thesis meeting.
 
 _Week 6_
-* Working on train and test set. Executing a hybrid recommender system using the LightFM model on the pre-processed event data, by using only the broadcaster as feature. 
-* (Credit one-hot encoding, subs tf-idf, writing sections, hybrid with broadcaster on March event data)
+* 6/05: Working on train and test set of March data. Executing a hybrid recommender system using the LightFM model on the pre-processed event data, by using only the broadcaster as feature. 
+* 7/05: 
+* (Credit one-hot encoding, subs tf-idf, writing sections.
