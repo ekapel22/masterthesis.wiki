@@ -37,3 +37,4 @@ _Week 6_
 * 7/05: Improving the offline dataset. Ran the LightFM model over improved dataset. New literature. 
 * 8/05: Finished mid-report with literature, improved data and improved evaluation section. A skeleton for a method section was made. 
 * 9/05: Perform the LightFM model with no content features, title as feature and broadcast + title as feature. Thesis meeting. 
+(Evaluation on npoprofileid level, features on series level)
