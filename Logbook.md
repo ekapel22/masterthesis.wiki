@@ -40,5 +40,5 @@ _Week 6_
 * 10/05: Test LightFM model with more event data. Look a bit at text feature selection. Investigate the workings of LightFM some more. 
 
 _Week 7_
-* 13/05: Test LightFM with pre-processed event data (removing duplicates and thresholding likes).
+* 13/05: Test LightFM with pre-processed event data (removing duplicates and thresholding likes). Try out different settings of LightFM. Look at tf-idf of titles. 
 <br>(Evaluation on npoprofileid level, features on series level)
