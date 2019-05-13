@@ -38,7 +38,7 @@ Project plan:
     <td>Mid-presentation: preliminary results evaluated. Hybrid recommender system was set up.</td>
   </tr>
   <tr>
-    <td>7</td>
+    <td><b>7</b></td>
     <td>13/05 - 17/05</td>
     <td>A/B testing was set up. </td>
   </tr>
