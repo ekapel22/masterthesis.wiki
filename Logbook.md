@@ -41,5 +41,6 @@ _Week 6_
 
 _Week 7_
 * 13/05: Test LightFM with pre-processed event data (removing duplicates and thresholding likes). Try out different settings of LightFM. Look at tf-idf of titles. 
-* 15/05: Receive feedback Go/No-Go. Perform LightFM model with standard deviation included as result. Perform the model on pre-processed titles (title words and title words with no stopwords). Progress representation NPO. 
+* 14.05: Perform LightFM model with standard deviation included as result. 
+* 15/05: Receive feedback Go/No-Go. Perform the LightFM model on pre-processed titles (title words and title words with no stopwords). Progress presentation NPO. 
 <br>(Evaluation on npoprofileid level, features on series level)
