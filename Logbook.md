@@ -47,5 +47,5 @@ _Week 7_
 * 19/05: Working on tf-idf (getting top tf-idf weights per row).
 
 _Week 8_
-* 20/05: Got TF-IDF and now performing on text content features (figuring out parameters). 
+* 20/05: Got TF-IDF and now performing on text content features (figuring out parameters). Prepared broadcaster, credits and genres as sideinfo. Got TF-IDF for titles, now only description and subtitles are left. These features are all on series level. 
 <br>(Evaluation on npoprofileid level, features on series level)
