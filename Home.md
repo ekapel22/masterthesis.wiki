@@ -43,7 +43,7 @@ Project plan:
     <td>A/B testing was set up. </td>
   </tr>
   <tr>
-    <td>8</td>
+    <td><b>8</b></td>
     <td>20/05 - 24/05</td>
     <td>Checked results of A/B testing. Experimented and tuned hyperparameters.</td>
   </tr>
