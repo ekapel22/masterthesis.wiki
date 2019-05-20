@@ -45,4 +45,7 @@ _Week 7_
 * 15/05: Receive feedback Go/No-Go. Perform the LightFM model on pre-processed titles (title words and title words with no stopwords). Present Progress presentation for the NPO team. 
 * 16/05: Implement feedback Go/No-Go into notebook RQ3. Look at the encoded vector length of the content features. Thesis meeting. 
 * 19/05: Working on tf-idf (getting top tf-idf weights per row).
+
+_Week 8_
+* 20/05: Got TF-IDF and now performing on text content features (figuring out parameters). 
 <br>(Evaluation on npoprofileid level, features on series level)
