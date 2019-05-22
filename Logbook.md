@@ -49,4 +49,5 @@ _Week 7_
 _Week 8_
 * 20/05: Got TF-IDF and now performing on text content features (figuring out parameters). Prepared broadcaster, credits and genres as sideinfo. Got TF-IDF for titles, now only description and subtitles are left. These features are all on series level. 
 * 21/05: Got TF-IDF for description, however there is not enough memory for subtitles. So working on TF-IDF on pyspark. Also working on predicting/ producing recommendation lists for users. 
-<br>(Evaluation on npoprofileid level, features on series level)
+* 22/05: TF-IDF for all text features on pyspark (series level). 
+<br>(Evaluation on npoprofileid level)
