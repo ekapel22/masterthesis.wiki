@@ -50,5 +50,6 @@ _Week 8_
 * 20/05: Got TF-IDF and now performing on text content features (figuring out parameters). Prepared broadcaster, credits and genres as sideinfo. Got TF-IDF for titles, now only description and subtitles are left. These features are all on series level. 
 * 21/05: Got TF-IDF for description, however there is not enough memory for subtitles. So working on TF-IDF on pyspark. Also working on predicting/ producing recommendation lists for users. 
 * 22/05: TF-IDF for all text features on pyspark (series level). Added all seriesRefs (mids), not only of the series that have been chosen. Refactor data pre-processing now in pyspark. 
-* 23/05: Have thesis meeting (without Marx). Worked on the content feature combinations. Work on preparing the model for running multiple models. Filter out user interaction data based on the length of a stream (at least 0.5 of a broadcast should be watched). 
+* 23/05: Have thesis meeting (without Marx). Worked on the content feature combinations. Work on preparing the model for running multiple models. 
+* 24/05: Filter out user interaction data based on the length of a stream (at least 0.5 of a broadcast should be watched). 
 <br>(Evaluation on npoprofileid level)
