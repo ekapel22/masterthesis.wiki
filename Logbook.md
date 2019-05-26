@@ -52,5 +52,5 @@ _Week 8_
 * 22/05: TF-IDF for all text features on pyspark (series level). Added all seriesRefs (mids), not only of the series that have been chosen. Refactor data pre-processing now in pyspark. 
 * 23/05: Have thesis meeting (without Marx). Worked on the content feature combinations. Work on preparing the model for running multiple models. 
 * 24/05: Filter out user interaction data based on the length of a stream (at least 0.5 of a broadcast should be watched). Fix inconsistencies of the features to ensure good combinations.  
-* 26/05: Fix the splitting of train and test into a training of 21 days and a testing of 1 day (it's linear now, like the real setting).
+* 26/05: Fix the splitting of train and test into a training of 21 days and a testing of 1 day (it's linear now, like the real setting). Work on running all the combinations smoothly (in order to compare models).
 <br>(Evaluation on npoprofileid level)
