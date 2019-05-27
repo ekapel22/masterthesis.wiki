@@ -55,5 +55,5 @@ _Week 8_
 * 26/05: Fix the splitting of train and test into a training of 21 days and a testing of 1 day (it's linear now, like the real setting). Work on running all the combinations smoothly (in order to compare models).
 
 _Week 9_
-* 27/05: Figure out how to produce recommendations lists for each user. 
+* 27/05: Figure out how to produce recommendations lists for each user. First try running a few combinations. 
 <br>(Evaluation on npoprofileid level)
