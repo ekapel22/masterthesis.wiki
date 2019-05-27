@@ -53,4 +53,7 @@ _Week 8_
 * 23/05: Have thesis meeting (without Marx). Worked on the content feature combinations. Work on preparing the model for running multiple models. 
 * 24/05: Filter out user interaction data based on the length of a stream (at least 0.5 of a broadcast should be watched). Fix inconsistencies of the features to ensure good combinations.  
 * 26/05: Fix the splitting of train and test into a training of 21 days and a testing of 1 day (it's linear now, like the real setting). Work on running all the combinations smoothly (in order to compare models).
+
+_Week 9_
+* 27/05: Figure out how to produce recommendations for each user. 
 <br>(Evaluation on npoprofileid level)
