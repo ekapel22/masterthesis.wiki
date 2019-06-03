@@ -61,6 +61,6 @@ _Week 9_
 * 31/05: Running all the combinations twice, and optimizing the best model once. 
 
 _Week 10_
-* 03/06: Preparing the model for setting it in production (online). Optimizing the best model again.  
+* 03/06: Working with mentor to get the model set for production (online). Optimizing the best model again. Cleaning notebooks and bucket. Working a bit on feedback May 29. 
 
 <br>(Evaluation on npoprofileid level)
