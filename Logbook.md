@@ -58,4 +58,9 @@ _Week 9_
 * 27/05: Figure out how to produce recommendations lists for each user. First try running a few combinations -> ran 1/3 of all combinations. Work a bit on related work section (add metadata subsection).
 * 28/05: Finish running all combinations. Looking at initial results and start interpreting them. Also, ran the best combination through the hyperparameter grid search. 
 * 29/05: Work on the deadline of Maarten Marx of today: finished describing the thesis skeleton. 
+* 31/05: Running all the combinations twice, and optimizing the best model once. 
+
+_Week 10_
+* 03/06: 
+
 <br>(Evaluation on npoprofileid level)
