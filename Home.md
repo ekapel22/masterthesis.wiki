@@ -53,7 +53,7 @@ Project plan:
     <td>Checked results of A/B testing. Experimented and tuned hyperparameters.</td>
   </tr>
   <tr>
-    <td>10</td>
+    <td><b>10</b></td>
     <td>03/06 - 07/06</td>
     <td>Results done.</td>
   </tr>
