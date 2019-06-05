@@ -62,6 +62,7 @@ _Week 9_
 
 _Week 10_
 * 03/06: Working with mentor to get the model set for production (online). Optimizing the best model again. Cleaning notebooks and bucket. Working a bit on feedback May 29. 
-* 04/06: Work on understanding the results better. Tweak model some more (thresholding). Prepare events data for more days. Prepare progress presentation for the NPO. 
+* 04/06: Work on understanding the results better. Tweak model some more (thresholding). Prepare events data for more days. Prepare progress presentation for the NPO (tomorrow). 
+* 05/06: Finish and give progress presentation for the NPO. Work on reflection and results for thesis meeting tomorrow. 
 
 <br>(Evaluation on npoprofileid level)
