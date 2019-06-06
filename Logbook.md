@@ -66,4 +66,4 @@ _Week 10_
 * 05/06: Finish and give progress presentation for the NPO. Work on reflection and results for thesis meeting tomorrow. Ran model a bit on new train/test set & only user thresholding.  
 * 06/06: Prepare reflection and results for thesis meeting. Improved evaluation current rec. system. Improved research questions notebook with statistics (t-tests). 
 
-<br>(Evaluation on npoprofileid level)
+<br>(EVALUATE CURRENT MODEL USING SEEN STUFF per user)
