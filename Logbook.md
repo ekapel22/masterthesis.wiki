@@ -65,5 +65,11 @@ _Week 10_
 * 04/06: Work on understanding the results better. Tweak model some more (thresholding). Prepare events data for more days. Prepare progress presentation for the NPO (tomorrow). 
 * 05/06: Finish and give progress presentation for the NPO. Work on reflection and results for thesis meeting tomorrow. Ran model a bit on new train/test set & only user thresholding.  
 * 06/06: Prepare reflection and results for thesis meeting. Improved evaluation current rec. system. Improved research questions notebook with statistics (t-tests). 
+* 07/06: Investigate the results with and without thresholding of users (without thresholding gives better results).
+* 09/06: Make a new evaluation set: one that contains everything that is recommended and then watched (not only chosen or only watched). 
+
+_Week 11_
+* 10/06: Fix train and test set. Change the testing with new train and test sets. Run all combinations with new train/test set. 
+* 11/06: Optimize the best combinations.
 
 <br>(EVALUATE CURRENT MODEL USING SEEN STUFF per user)
