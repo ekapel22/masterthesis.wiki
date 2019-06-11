@@ -70,6 +70,6 @@ _Week 10_
 
 _Week 11_
 * 10/06: Fix train and test set. Change the testing with new train and test sets. Run all combinations with new train/test set. 
-* 11/06: Optimize the best combinations.
+* 11/06: Optimize the best combinations several times. Fix EDA a bit on series level. Write methodology a bit. 
 
 <br>(EVALUATE CURRENT MODEL USING SEEN STUFF per user)
