@@ -72,6 +72,9 @@ _Week 11_
 * 10/06: Fix train and test set. Change the testing with new train and test sets. Run all combinations with new train/test set. 
 * 11/06: Optimize the best combinations several times. Fix EDA a bit on series level. Write methodology a bit. 
 * 12/06: Work on writing the methodology. Look into results of combinations a bit. Work on evaluation of RQ1. Have the global method section finished, however i'm not happy with the flow and may change it up a bit. Also, looked a bit into the data section. 
-* 13/06: 
+* 13/06: Running RQ2 experimental setup. 
+* 14/06: Running RQ2 experimental setup. 
+* 15/06: Writing out experimental setup. 
 
-<br> (Methodology!!)
+_Week 12_
+* 17/06 - 21/06: Writing and fixing thesis sections. 
