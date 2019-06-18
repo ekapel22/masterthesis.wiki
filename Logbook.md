@@ -77,4 +77,4 @@ _Week 11_
 * 15/06: Writing out experimental setup. 
 
 _Week 12_
-* 17/06 - 21/06: Writing and fixing thesis sections. 
+* 17/06 - 21/06: Writing and fixing thesis sections. Cleaning notebooks for github. 
