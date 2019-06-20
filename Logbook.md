@@ -78,3 +78,5 @@ _Week 11_
 
 _Week 12_
 * 17/06 - 21/06: Writing and fixing thesis sections. Cleaning notebooks for github. 
+
+<br> http://www.statskingdom.com/140MeanT2eq.html
